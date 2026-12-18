@@ -14,6 +14,14 @@
 ## 🌟 Quick Links & Deliverables
 
 - 🌐 **Live Web Application**: [https://sarcastone.streamlit.app/](https://sarcastone.streamlit.app/)
+- 🎬 **Demo Video**: [https://youtu.be/ajWecF73c9Q?si=8FCLYB4INP6qQ7DM](https://youtu.be/ajWecF73c9Q?si=8FCLYB4INP6qQ7DM)
+- 💻 **GitHub Repository**: [https://github.com/N-PRANAV-SAI/SarcasTone](https://github.com/N-PRANAV-SAI/SarcasTone)
+
+## Screenshots
+
+| Overview & Dataset Statistics | Multimodal Incongruity Analysis | 5-Fold Cross-Validation Comparison |
+|---|---|---|
+| ![SarcasTone Overview](assets/screenshots/home.png) | ![SarcasTone Multimodal Analysis](assets/screenshots/demo-workflow.png) | ![SarcasTone Model Comparison](assets/screenshots/results.png) |
 - 📄 **IEEE Research Paper (PDF)**: [SarcasTone_IEEE_Research_Paper.pdf](SarcasTone_IEEE_Research_Paper.pdf)
 - 📝 **IEEE Research Paper (Word .docx)**: [SarcasTone_IEEE_Research_Paper.docx](SarcasTone_IEEE_Research_Paper.docx)
 - 🖥️ **Presentation Slides (10 Slides .pptx)**: [SarcasTone_10_Slides_Presentation.pptx](SarcasTone_10_Slides_Presentation.pptx)
